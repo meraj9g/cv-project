@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #EEE;
+    font-family: "Changa", sans-serif;
+}
+#conteiner{
+    max-width: 1000px;
+    background-color: aquamarine;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+#meraj-pic{
+    height: 120px;
+    width: 100px;
+    border-radius: 50%;
+    float: left;
+    border: 3px solid white;
+}
+
+.header-bio{
+    float:left;
+    padding: 30px;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: #11999e;
+}
+
+.contact{
+    float: right;
+    padding: 30px;
+}
+.contact a{
+    text-decoration: none;
+    
+    color:teal;
+    font-weight: bold;
+    
+}
+.contact a:hover{
+    text-decoration: underline;
+    color: tomato;
+}
+.div-clear{
+    clear: both;
+}
+hr{
+    border: solid black 3px;
+    width: 100%;
+    margin: 20px auto;
+    border-bottom: 0px;
+}
+
+#personal-section{
+
+}
+
+.left-div{
+    float: left;
+    width: 30%;
+}
+
+.right-div{
+    float: left;
+    width:70%
+}
+
+.comon-hr{
+    border: solid black 1px;
+    margin: 20px auto;
+    width: 100%;
+    border-bottom: none;
+    
+}
+
+.right-50l{
+    width: 48%;
+    float: left;
+    text-align: justify;
+}
+
+.right-50r{
+    width: 48%;
+    float: right;
+    text-align: justify;    
+}
+
+.footer{
+    text-align: center;
+    height: auto;
+    width: 100%;
+    background-color: black;
+    padding: 30px;
+}
+
+.footer a{
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+    
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
+
+.copyright{
+    color:white;
+    margin-top: 30px;
+}
